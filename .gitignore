@@ -1,0 +1,9 @@
+# Virtual environment and Python cache
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Created while using the app
+uploaded_images/
+data/annotations.csv

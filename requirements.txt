@@ -1,0 +1,6 @@
+streamlit>=1.30
+opencv-python-headless
+pillow
+pandas
+numpy
+streamlit-image-coordinates
